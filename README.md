@@ -115,7 +115,9 @@ version/GUID pair is passed downstream so a deployment during the build does not
 change the selected version. API/authentication failures fail the check; a missing
 marker requires an existing accessible target branch before an initial build runs.
 Pushes and pull requests still build/test tools for CI. Python-only FastFlags
-tracking runs independently and does not wait for, or require, a .NET build.
+tracking lives in [.github/workflows/flags-tracker.yml](.github/workflows/flags-tracker.yml),
+runs every 5 minutes within the same schedule windows as the client tracker, and does
+not wait for, or require, a .NET build.
 
 The preflight can also run locally without cloning the target repository:
 
