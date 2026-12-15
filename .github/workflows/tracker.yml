@@ -2,7 +2,7 @@ name: Roblox Tracker
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/20 * * * *'
   workflow_dispatch:
     inputs:
       channel:
